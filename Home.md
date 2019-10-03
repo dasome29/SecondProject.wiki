@@ -9,6 +9,10 @@
 
 **Profesor: Isaac Ramírez Herrera**
 
-**Estudiante: Sebastián Mora Godínez**
+
+**Estudiante:**
+
+**Sebastián Mora Godínez**
+**David Solís Mendez**
 
 **Carné: 2019227554**
