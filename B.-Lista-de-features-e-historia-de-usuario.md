@@ -1,4 +1,4 @@
-1. Yo como usuario deseo agrega documentos en formato .pdf, .docx y .txt a la biblioteca de la aplicación.
+1. Yo como usuario deseo agregar documentos en formato .pdf, .docx y .txt a la biblioteca de la aplicación.
 
 2. Yo como usuario deseo eliminar o actualizar documentos previamente agregados para facilitar la administración de la biblioteca.
 
