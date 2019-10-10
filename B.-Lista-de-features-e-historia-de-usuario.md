@@ -6,7 +6,7 @@
 
 4. Yo como usuario deseo seleccionar frases o palabras individuales para realizar búsqueda de texto dentro de los documentos agregados a la biblioteca  
 
-5.Yo como usuario quiero ordenar los resultados de la búsqueda por nombre del archivo, fecha de creación y tamaño.
+5. Yo como usuario quiero ordenar los resultados de la búsqueda por nombre del archivo, fecha de creación y tamaño.
 
 6. Yo como programador quiero mostrar en los resultados de la búsqueda extractos del documento donde aparece la palabra para facilitar la visualización de los resultados.
 
