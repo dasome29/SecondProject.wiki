@@ -1,1 +1,1 @@
-.
+Text finder es una aplicación de escritorio escrita en Java que permite buscar texto en archivo en .txt, .pdf y .docx. Una vez que la aplicación ha indizado los documentos, el usuario puede realizar búsqueda de texto. La aplicación muestra los resultados de la búsqueda en todos los documentos y muestra al usuario extractos del documentos donde aparece la palabra. Además el usuario tendrá la posibilidad de ordenar los resultados por nombre del archivo, tamaño y fecha de creación. 
