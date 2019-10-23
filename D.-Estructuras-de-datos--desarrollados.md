@@ -1,1 +1,5 @@
-.
+## Listas de enlazadas
+
+
+Las listas enlazadas simples están compuestas por objetos de tipo T para permitir que sean génericas. Donde cada uno de los elementos es un nodo que tiene una referencia al siguiente nodo lo cual permite facilitar su recorrido en el momento que sea necesario, además de encontrar o remover elementos en posiciones específicas. Cada palabra agregada al árbol binario contará con una lista enlazada que contendrá los documentos de la biblioteca de la aplicación en donde se encuentra esa palabra. De esta manera cuando se realice la búsqueda de la palabra en el árbol binario se podrá tener acceso a sus concurrencias. Por otra parte este tipo de estructura de dato es utilizado para guardar las lineas en donde se encuentra la palabra dentro de un documento en específico, 
+## Árboles binarios 
