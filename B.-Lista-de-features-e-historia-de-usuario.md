@@ -11,3 +11,18 @@
 6. Yo como programador quiero mostrar en los resultados de la búsqueda extractos del documento donde aparece la palabra para facilitar la visualización de los resultados.
 
 7. Yo como usuario quiero ver resaltado las palabras o la frase buscada en el documento para facilitar la visualización de los resultados.
+
+
+## Features
+
+### Biblioteca
+
+1, 2
+
+### Indización y búsqueda de texto
+
+3, 4
+
+### VIsualización de resultados
+5, 6, 7
+
