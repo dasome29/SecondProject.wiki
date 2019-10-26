@@ -1,0 +1,1 @@
+![Plan de criticalidad](https://github.com/dasome29/SecondProject/blob/Sebasti%C3%A1n/src/Plan%20de%20criticalidad.png)
