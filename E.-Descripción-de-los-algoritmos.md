@@ -1,6 +1,6 @@
 ## Algoritmo de ordenamiento QuickSort
 
-Este algoritmo de ordenamiento es uno de los más eficiente y por ende más utilizados actualmente. Primeramente se escoge un elemento pivote para luego comparar los valores previos y posteriores al pivotes y situarlos en la mitad que les corresponden. Una vez que los índices se cruzan se vuelve a repetir el proceso recursivamente para cada una de las mitades de la lista.
+Este algoritmo de ordenamiento es uno de los más eficientes y por ende más utilizados actualmente. Primeramente se escoge un elemento pivote para luego comparar los valores previos y posteriores al pivotes y situarlos en la mitad que les corresponden. Una vez que los índices se cruzan se vuelve a repetir el proceso recursivamente para cada una de las mitades de la lista.
 
 
 ## Algoritmo de ordenamiento BubbleSort
