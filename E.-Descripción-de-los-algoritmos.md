@@ -25,13 +25,13 @@ Este método es utilizado para insertar cada una de las palabra de cada document
 
 ## VerifyFormat 
 
-Por medio de este mérodo se verifica cual de los tres formatos disponibles en la aplicación pertenece el documentos para así llamar al método que cuenta con las bibliotecas correspondientes para realizar el parseo para cada uno de los tres tipod de documentos.
+Por medio de este método se verifica cual de los tres formatos disponibles en la aplicación pertenece el documentos para así llamar al método que cuenta con las bibliotecas correspondientes para realizar el parseo para cada uno de los tres tipos de documentos.
 
 
 ## SearchPhrase
 
-Para realizar las búsquedas por frases, primeramente se parsea la frase y se obtiene la lista de concuerrencias de la primera palabra de la frase, a partir de esta lista se comienzan a buscar la frase. A partir de las lineas en donde se encuentra la primera palanbra, se comienza a verificar si se encuentra el resto de la frase, en caso de no ser así, se continua veirficando en las siguientes líneas.
+Para realizar las búsquedas por frases, primeramente se parsea la frase y se obtiene la lista de concuerrencias de la primera palabra de la frase, a partir de esta lista se comienzan a buscar la frase. A partir de las lineas en donde se encuentra la primera palanbra, se comienza a verificar si se encuentra el resto de la frase, en caso de no ser así, se continua verificando en las siguientes líneas.
 
 ## UpdateDocuments
 
-Primeramente se verifican cuales documentos seleccionó el usuario para actualizar y se eliminan tanto de las palabras del árbol binario como de las concurrencias donde se encuentra el documento, luego este se vuelve a indizar para que esta vez incluya los cambios realizados por el usaurio.
+Primeramente se verifican cuales documentos seleccionó el usuario para actualizar y se eliminan tanto las palabras del árbol binario como de las concurrencias donde se encuentra el documento, luego este se vuelve a indizar para que esta vez incluya los cambios realizados por el usaurio.
